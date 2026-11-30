@@ -1,0 +1,23 @@
+body{
+  border: 5px solid black;
+  margin: 0;
+  padding: 0;
+  margin-right: 0px;
+  height: 676px;
+  background-color: hwb(52 4% 5% / 0.8156862745098039);
+  
+}
+
+div{
+  margin-left: 10px;
+  
+}
+button{
+  background-color: blue;
+  color: white;
+  border: 1px solid blue;
+  width: 100px;
+  height: 30px;
+  padding: 5px;
+  margin-left: 30px;
+}
